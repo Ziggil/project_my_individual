@@ -17,6 +17,11 @@
 
 ---
 
+### Логотип 
+
+# ![CodnitoWeb Logo](docs/assets/logo/favicon.ico) CodnitoWeb
+
+
 ## 📸 Как выглядит
 
 ![Главная страница](docs/assets/screenshots/current/v9.1.0/home_v9.png)
