@@ -11,6 +11,6 @@ media/
 .env
 
 
-.venv_linux_work/
+.venv_linux/
 
 backups/
