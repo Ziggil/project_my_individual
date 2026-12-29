@@ -3,7 +3,7 @@ from django.shortcuts import render
 # Create your views here.
 from django.shortcuts import render,redirect
 from .models import Articles
-from .forms import ArticlesFrom
+from .forms import ArticlesForm
 from django.views.generic import DetailView,UpdateView,DeleteView
 #Сущуствует множество предустановленных классов помимо DetailView
 
@@ -35,7 +35,7 @@ class ArticlesUpdateView(UpdateView):
     model=Articles
     template_name = "articles/create.html"
 
-    form_class=ArticlesFrom
+    form_class=ArticlesForm
 
 #страница удаления статьи
 class ArticlesDeleteView(DeleteView):
@@ -49,7 +49,7 @@ class ArticlesDeleteView(DeleteView):
 def create(request):
     error=''
     if request.method=="POST":
-        form =ArticlesFrom(request.POST)
+        form =ArticlesForm(request.POST)
         #is_valid-метод который позволяет проверить являются ли данные корректно заполненными
         if form.is_valid():
             form.save()
@@ -58,7 +58,7 @@ def create(request):
         else:
             error="Форма была неверной"
 
-    form=ArticlesFrom()
+    form=ArticlesForm()
 
     data={
         'form':form,

@@ -5,7 +5,7 @@ from .models import Articles
 from django.forms import ModelForm, TextInput, DateTimeInput, Textarea
 
 # Определяем форму на основе модели Articles
-class ArticlesFrom(ModelForm):
+class ArticlesForm(ModelForm):
     class Meta:
         # Связать форму с моделью Articles
         model = Articles
